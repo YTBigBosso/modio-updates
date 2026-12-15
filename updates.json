@@ -1,0 +1,17 @@
+{
+    "schema": 1,
+    "product": "MODIO",
+    "generated_at": "2026-12-15T23:07:30Z",
+    "channels": {
+        "stable": null,
+        "beta": null,
+        "nightly": {
+            "version": "0.3.4",
+            "title": "Modio Studio v0.3.4",
+            "notes": "test",
+            "download_url": "https://modio.rf.gd/dist/CODModStudio/zip",
+            "sha256": "5d26590459a4bea21f9eab6c27737d96453e0a52f9060f7a0f7bf45a846f8737",
+            "published_at": "2026-12-15 15:12:54"
+        }
+    }
+}
