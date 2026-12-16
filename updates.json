@@ -1,15 +1,15 @@
 {
     "schema": 1,
     "product": "MODIO",
-    "generated_at": "2026-12-16T23:22:03Z",
+    "generated_at": "2026-12-16T23:35:13Z",
     "channels": {
         "stable": {
-            "version": "0.3.4",
-            "title": "MODIO Desktop V0.3.4",
-            "notes": "MODIO Desktop V0.3.4 introduces automatic update downloads, SHA-256 file integrity verification, secure update installation, GitHub release integration and improved release channel management.",
-            "download_url": "https://github.com/YTBigBosso/modio-updates/releases/download/v0.3.4/MODIO-v0.3.4.zip",
-            "sha256": "ab41739f0a7418095375fd7d8c42671850f14e08c5e6c433c82c28a15c4faa9f",
-            "published_at": "2026-12-16 15:28:00"
+            "version": "0.3.5",
+            "title": "MODIO Desktop V0.3.5",
+            "notes": "MODIO Desktop V0.3.5 introduces central server API integration, website connection diagnostics, configurable update sources and improved release verification. This update establishes the foundation for unified website and desktop accounts.",
+            "download_url": "https://github.com/YTBigBosso/modio-updates/releases/download/v0.3.5/MODIO-v0.3.5.zip",
+            "sha256": "61437916ddec1c602e7e428c7599a82e126708e2858d5f9dfd89e3df7d45acc1",
+            "published_at": "2026-12-16 15:41:10"
         },
         "beta": null,
         "nightly": {
