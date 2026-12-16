@@ -1,9 +1,16 @@
 {
     "schema": 1,
     "product": "MODIO",
-    "generated_at": "2026-12-15T23:07:30Z",
+    "generated_at": "2026-12-16T23:22:03Z",
     "channels": {
-        "stable": null,
+        "stable": {
+            "version": "0.3.4",
+            "title": "MODIO Desktop V0.3.4",
+            "notes": "MODIO Desktop V0.3.4 introduces automatic update downloads, SHA-256 file integrity verification, secure update installation, GitHub release integration and improved release channel management.",
+            "download_url": "https://github.com/YTBigBosso/modio-updates/releases/download/v0.3.4/MODIO-v0.3.4.zip",
+            "sha256": "ab41739f0a7418095375fd7d8c42671850f14e08c5e6c433c82c28a15c4faa9f",
+            "published_at": "2026-12-16 15:28:00"
+        },
         "beta": null,
         "nightly": {
             "version": "0.3.4",
